@@ -1,3 +1,9 @@
+# UX Writing Audit
+
+- The skill is `SKILL.md`. People copy it from `main`, so a merge publishes it.
+- The installed name is `ux-microcopy-audit`, not the repo's name. Keep it: it is the folder and the slash command people use.
+- The README repeats the skill's categories, priorities and example findings. Change both together.
+
 ## graphify
 
 This project has a knowledge graph at graphify-out/ with god nodes, community structure, and cross-file relationships.

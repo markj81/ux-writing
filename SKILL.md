@@ -149,7 +149,7 @@ When in doubt, ask: "Could this copy cause a user to make an irreversible mistak
 
 | Bad | Good | Why |
 |-----|------|-----|
-| "Oops! An error has occurred" | "Something didn't work. Try again." | Mixed casual + formal |
+| "Oops! An error has occurred" | "We couldn't load your projects. Try again." | One consistent tone, and says what failed |
 | "Your request has been processed successfully" | "Done — your changes are saved" | Robotic → human |
 | "Awesome! You did it!" | "Account created" | Over-enthusiastic for a routine action |
 | "We are unable to fulfill your request at this time" | "We couldn't complete that right now" | Legalese → plain language |
@@ -202,9 +202,9 @@ When in doubt, ask: "Could this copy cause a user to make an irreversible mistak
 |-----|------|-----|
 | "Project successfully saved" | "Project saved" | "Successfully" adds nothing |
 | "Please enter your email" | "Enter your email" | "Please" is filler in UI |
-| "Click the button to submit" | "Submit" | They know it's a button |
+| "Click the button to send your message" | "Send message" | They know it's a button |
 | "Note: This action cannot be undone" | "This action cannot be undone" | "Note:" is a filler prefix |
-| "Are you sure you want to delete?" / "Yes" / "No" | "Delete this project?" / "Delete" / "Cancel" | Name the actions, not yes/no |
+| "Are you sure you want to delete?" / "Yes" / "No" | "Delete this project? This can't be undone." / "Delete" / "Cancel" | Cut the filler, keep the consequence, name the actions |
 | Page title: "Settings" / Subtitle: "Your settings" | Page title: "Settings" / Subtitle: "Manage your account, notifications, and preferences" | Don't repeat — add value |
 
 ### 8. Localization readiness (low)
@@ -339,7 +339,7 @@ Where to look for user-facing strings in each framework.
 
 ## Cross-skill integration
 
-When findings fall outside this skill's scope, hand off to the appropriate companion skill:
+When findings fall outside this skill's scope, hand off to the appropriate companion skill. These are separate skills and are not included with this one. If one isn't installed, report the finding as normal and skip the handoff.
 
 | Finding type | Hand off to | Example |
 |-------------|-------------|---------|
@@ -395,7 +395,7 @@ These are the authoritative sources behind each audit category. Consult them for
 - **Google Material Design — Writing**: https://m3.material.io/foundations/content-design/overview
 - **Apple Human Interface Guidelines — Writing**: https://developer.apple.com/design/human-interface-guidelines/writing
 - **Microsoft Fluent UI — Voice and Tone**: https://fluent2.microsoft.design/content-design
-- **Shopify Polaris — Content Guidelines**: https://polaris-react.shopify.com/content/actionable-language
+- **Shopify Polaris — Content Guidelines** (legacy, Polaris React is deprecated): https://polaris-react.shopify.com/content/actionable-language
 - **Atlassian Design System — Designing Messages**: https://atlassian.design/foundations/content/designing-messages
 
 ### Accessibility and inclusivity

@@ -90,7 +90,7 @@ Every rule includes a table of concrete bad-to-good rewrites:
 | "Submit" | "Save changes" | Tells the user what will happen |
 | "OK" | "Save draft" | Names the action |
 | "Error 422" | "This email is already registered. Try signing in instead." | Actionable, no error code |
-| "Oops! An error has occurred" | "Something didn't work. Try again." | Mixed casual + formal |
+| "Oops! An error has occurred" | "We couldn't load your projects. Try again." | One consistent tone, and says what failed |
 
 ### 20 common anti-patterns
 
@@ -117,7 +117,7 @@ Knows where to find user-facing strings in:
 
 ### Cross-skill integration
 
-Hands off related findings to companion skills when appropriate:
+Hands off related findings to companion skills when appropriate. These are separate skills, not included in this repo. Without them, the audit still reports the finding.
 
 | Finding | Hands off to |
 |---------|-------------|
@@ -143,7 +143,7 @@ The audit rules are grounded in established UX writing research and industry sta
 - [Nielsen Norman Group](https://www.nngroup.com/articles/ux-writing-study-guide/) — error messages, scannability, empty states, confirmation dialogs
 - [Google Material Design](https://m3.material.io/foundations/content-design/overview) — content design guidelines
 - [Apple HIG](https://developer.apple.com/design/human-interface-guidelines/writing) — writing guidelines
-- [Shopify Polaris](https://polaris-react.shopify.com/content/actionable-language) — actionable language patterns
+- [Shopify Polaris](https://polaris-react.shopify.com/content/actionable-language) — actionable language patterns (legacy, Polaris React is deprecated)
 - [WCAG 2.2](https://www.w3.org/WAI/WCAG22/Understanding/error-identification) — error identification, labels, text alternatives
 - *Strategic Writing for UX* by Torrey Podmajersky
 - *Microcopy: The Complete Guide* by Kinneret Yifrah
@@ -153,4 +153,4 @@ Full reference list with direct links in [SKILL.md](SKILL.md#references).
 
 ## License
 
-MIT
+[MIT](LICENSE)
